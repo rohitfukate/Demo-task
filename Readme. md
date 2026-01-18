@@ -1,0 +1,59 @@
+## ✅ How to Test the Application (IMPORTANT)
+
+### Live URLs
+- Frontend (Live UI): https://your-frontend-url.vercel.app
+- Backend API: https://your-backend-url/api/
+
+---
+
+### 1️⃣ Test CRUD Operations (UI)
+
+1. Open the live frontend URL
+2. Navigate to **Items / Inventory** page
+3. Click **Add New**
+4. Fill the form and click **Save** (Create)
+5. Verify item appears in the list
+6. Click **Edit** on the item, update values, and save (Update)
+7. Click **Delete** and confirm (Delete)
+8. Verify item is removed from the list
+
+All CRUD operations work end-to-end on the live deployment.
+
+---
+
+### 2️⃣ Test Report / Dashboard
+
+1. Navigate to `/dashboard`
+2. View:
+   - Total items count
+   - Status-wise breakdown chart
+   - Category-wise distribution
+3. Add / Update / Delete items from the CRUD page
+4. Refresh dashboard
+5. Verify charts update according to database data
+
+---
+
+### 3️⃣ Test Third-Party API Integration
+
+1. Navigate to **External API / Weather** page
+2. Enter a city name (e.g., Mumbai)
+3. Click **Fetch Data**
+4. Verify live data is displayed from the third-party API
+
+---
+
+### 4️⃣ API Testing (Optional – REST)
+
+CRUD APIs:
+- POST `/api/items/`
+- GET `/api/items/`
+- PUT `/api/items/{id}/`
+- PATCH `/api/items/{id}/`
+- DELETE `/api/items/{id}/`
+
+Dashboard API:
+- GET `/api/dashboard/summary/`
+
+External API:
+- GET `/api/external/weather/?city=Mumbai`
